@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+  
+  html {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    line-height: 1.6;
+    color: #373f51;
+    background: linear-gradient(135deg, #373f51 0%, #008dd5 50%, #373f51 100%);
+  }
+}
+
+@layer components {
+  .glass-effect {
+    @apply backdrop-blur-lg bg-white/20 border border-white/30;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 rounded-lg border border-dogwood-300 focus:ring-2 focus:ring-celestial-500 focus:border-transparent transition-all duration-200;
+  }
+  
+  .btn-primary {
+    @apply w-full bg-gradient-to-r from-celestial-500 to-celestial-600 hover:from-celestial-600 hover:to-celestial-700 text-white font-medium py-3 px-6 rounded-lg transition-all duration-200 transform hover:scale-[1.02] focus:outline-none focus:ring-2 focus:ring-celestial-500 focus:ring-offset-2;
+  }
+  
+  .card-shadow {
+    @apply shadow-2xl shadow-black/10;
+  }
+}
